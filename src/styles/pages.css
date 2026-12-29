@@ -451,12 +451,15 @@ main {
 }
 
 .member small {
-  display: flex;
-  gap: 6px;
-  justify-content: center;
-  align-items: center;
+  display: block;
   margin-bottom: 12px;
   color: #666
+}
+
+.member small svg {
+  display: inline-block;
+  vertical-align: -2px;
+  margin-right: 6px
 }
 
 /* FAQ */

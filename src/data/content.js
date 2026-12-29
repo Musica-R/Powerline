@@ -23,11 +23,11 @@ export const nav = [['/', 'Home'], ['/about', 'About'], ['/services', 'Services'
 
 export const quick = [
   ['Shield', 'A Grade Licence', 'Electrical Contractor CA 485, Kerala State Electricity Licensing Board'],
-  ['Bolt', 'HV & LV Projects', 'Industrial and commercial electrification, 11 kV to 220 kV'],
+  ['Bolt', 'HV & LV Projects', 'Industrial and commercial electrification, 11 kV to 33 kV'],
   ['Factory', 'Own Fabrication Shop', 'Control, motor control and relay panels built in-house'],
   ['Users', '33 Member Team', 'Supervisors, electricians, cable jointer and draftsman'],
 ];
-export const stats = [[20, '+', 'Years of Experience'], [27, '+', 'Major Clients'], [33, '', 'Team Members'], [220, ' kV', 'Switchyard Capability']];
+export const stats = [[20, '+', 'Years of Experience'], [27, '+', 'Major Clients'], [33, '', 'Team Members'], [33, ' kV', 'Switchyard Capability']];
 export const services = [
   ['Bolt', 'HV & LV Electrification', 'Complete industrial and commercial electrification from concept to commissioning, including 11 kV / 22 kV pole structures and switchyards.', "/assets/hv.jpg"],
   ['Gear', 'Transformers & DG Sets', 'Erection and commissioning of power transformers from 100 KVA to 10 MVA and generators from 20 KVA to 2.5 MW.', "/assets/form1.jpg"],
@@ -36,63 +36,54 @@ export const services = [
   ['Tool', 'Switchgear & Supplies', 'Supply of MCCBs, switch fuse units, contactors, relays, motor starters, wires, insulators, lightning arresters and AB switches.', "/assets/switch.jpg"],
   ['Building', 'Consultancy & Design', 'Electrical design with AutoCAD, scheme preparation as per Inspectorate rules, estimation and project planning for campuses and buildings.', "/assets/cad.jpg" ],
 ];
-export const assets = ['Power transformers 100 KVA to 10 MVA', 'Oil, Air, SF-6 and Vacuum circuit breakers', '11 kV – 220 kV switchyards and substations', 'Electrical induction furnaces', 'Motors 2.5 kW to 2 MW, flame proof / explosion proof switchgear', 'Cables 1.1 kV to 33 kV laying, joining and termination', 'EOT cranes of different capacities', 'UPS and HVAC systems', 'Lightning protection and earthing', 'Motor and power control centres, all motor starters'];
+export const assets = ['Power transformers 100 KVA to 10 MVA', 'Oil, Air, SF-6 and Vacuum circuit breakers', '11 kV – 33 kV switchyards and substations', 'Electrical induction furnaces', 'Motors 2.5 kW to 2 MW, flame proof / explosion proof switchgear', 'Cables 1.1 kV to 33 kV laying, joining and termination', 'EOT cranes of different capacities', 'UPS and HVAC systems', 'Lightning protection and earthing', 'Motor and power control centres, all motor starters'];
 export const brands = ['Larsen & Toubro', 'Siemens', 'ABB', 'Havells', 'HPL', 'Finolex', 'Anchor'];
 export const manpower = [['Supervisors', 3], ['Draftsman', 1], ['Accountant', 1], ['Office Assistants', 2], ['Electricians', 15], ['Helpers', 10], ['HV Cable Jointer', 1]];
 
-// [client, location, nature of work, project value]  (ordered by S.No in the project list)
+// [client, location, nature of work, project value]  (shown on the website in this order)
 export const clients = [
-  // 1
+  ['Agrispurt Biotech Pvt. Ltd.', 'Kerala', '3000 KVA transformer and electrification work', ''],
+  ['United Breweries Ltd', 'Kanjikode, Palakkad', 'MV additions and alterations: 1600 KVA transformer, 125 KVA DG set, all panel boards, HT/LT cabling and termination, 1010 KVA and 380 KVA DG synchronisation', ''],
+  ['Trusteel Pvt. Ltd.', 'Kerala', '1000 KVA transformer and electrification work', ''],
   ['APJ Refineries', 'NIDA, Kanjikode, Palakkad', 'Total plant electrification from concept to commissioning: 22 kV 4-pole structure & switchyard, 400 KVA transformer, 320 KVA DG set, all panel boards, HT/LT cabling and end termination, all accessories', '₹30 Lakhs'],
-  // 2
   ['Mannarkat Steels Pvt. Ltd.', 'Wise Park, Kanjikode', 'Total plant electrification including 150 HP blower motor and star-delta starter installation', ''],
-  // 3
   ['Aditya Fabrics', 'Koyyamarakkadu, Kanjikode', 'Total plant electrification: 11 kV 4-pole structure & switchyard, 400 KVA transformer, 380 KVA DG set, all panel boards, LT cable laying and termination, all accessories', ''],
-  // 4
   ['Pyarilal Foams Pvt. Ltd.', 'Koyyamarakkadu, Kanjikode', 'Total plant electrification: 11 kV 4-pole structure & switchyard, 400 KVA transformer, 250 KVA DG set, all panel boards, LT cable laying and termination, all accessories', ''],
-  // 5
   ['Star India Conveyors', 'NIDA, Kanjikode', 'Total plant electrification: 22 kV 4-pole structure & switchyard, 315 KVA transformer, all panel boards, LT cable laying and termination, all accessories', ''],
-  // 6
   ['MILMA Cattle Feed Plant', 'Malampuzha, Palakkad', 'Lighting installation, cable laying for new conveyors, LT cable laying and termination, all accessories', ''],
-  // 7
   ['ICCONS Hospital', 'Kavalappara, Shornur, Palakkad', 'Electrification (for Habitat Technology Group, Thiruvananthapuram): lighting system, UPS system, APFC panel and lightning protection systems', ''],
-  // 8
   ['Ahalia Integrated Campus', 'Palakkad (for Habitat Technology Group)', 'Total electrical consultancy for the integrated campus: engineering college, pharmacy college, MBA, administrative block and hostel block, 4,00,000 sq ft', ''],
-  // 9
   ['Empee Distilleries Ltd', 'NIDA, Kanjikode', 'Total plant electrification: 22 kV 4-pole structure & switchyard, 400 KVA transformer, 250 KVA DG set, all panel boards, LT cable laying and termination', ''],
-  // 10
   ['Mullas Wedding Centre', 'Mannarkkad, Palakkad', 'Total electrification: 11 kV 2-pole structure & switchyard, 250 KVA transformer, 125 KVA and 62.5 KVA DG sets, 11 kV single-panel HT SFU, all panel boards, HT/LT cabling and termination, all accessories', ''],
-  // 11
   ['Aryanet Institute of Technology', 'Velikkad, Mundur, Palakkad', 'Total electrification of the engineering college: 11 kV 4-pole structure & switchyard, 250 KVA outdoor transformer, 62.5 KVA DG set, all panel boards', ''],
-  // 12
   ['Kolumbil Gardens', 'Ollavakkode (Mr Abdul Jabbar)', 'Total electrification of apartments: 11 kV 2-pole structure & switchyard, 160 KVA indoor transformer, 62.5 KVA DG sets, 11 kV single-panel HT SFU, all panel boards, HT/LT cabling and termination, all accessories', ''],
-  // 13
-  ['Augustan Textile Colours', 'Kanjikode', 'MV additions and alterations: 125 KVA DG set, all panel boards, HT/LT cabling and end termination, all accessories', ''],
-  // 14
+  ['Augustan Textile Colours', 'Kanjikode', 'MV additions and alterations: 1010 KVA DG set, all panel boards, HT/LT cabling and end termination, all accessories', ''],
   ['Greenway Polymers', 'Pattathalachi, Palakkad', 'Total plant electrification: 11 kV 4-pole structure & switchyard, 450 KVA transformer, all panel boards, LT cable laying and termination, all accessories', ''],
-  // 15
   ['PepsiCo Holding India Ltd', 'Kanjikode, Palakkad', 'MV additions and alterations: 125 KVA DG set, all panel boards, HT/LT cabling and end termination, all accessories', ''],
-  // 16
-  ['United Breweries Ltd', 'Kanjikode, Palakkad', 'MV additions and alterations: 125 KVA DG set, all panel boards, HT/LT cabling and termination, 1010 KVA and 380 KVA DG synchronisation', ''],
-  // 17
   ['Inox Wind Infrastructure Services Ltd', 'Palakkad', 'HT/LT cable laying and termination', ''],
-  // 18
   ['Abhilash Theatre', 'Mukkam, Calicut – 673602', 'Electrification for the motion picture exhibitor', ''],
-  // 20
   ['Bioingredia Naturals Pvt. Ltd.', 'Kerala', '500 KVA transformer, 125 KVA DG set, full electrical work', '₹65 Lakhs'],
-  // 21
   ['Vera Display', 'Kerala', '630 KVA transformer and electrification work', '₹43 Lakhs'],
-  // 26
   ['Iconn Plastics', 'Kerala', '400 KVA transformer and electrification work', '₹21 Lakhs'],
-  // 27
   ['Valluvanad Hospital', 'Kerala', '2 × 400 KVA transformers, 2 × 400 KVA DG sets', '₹52 Lakhs'],
+  ['Mammus Hotel', 'Palakkad', '630 KVA transformer and electrification work', ''],
+  ['JAS Aluminium Pvt. Ltd.', 'Kerala', '1000 KVA transformer and electrification work', ''],
 ];
 
 export const team = [
+  ['Jayakumar V', 'Technical Manager', 'B.Tech EEE · A Class Supervisory Licence (Grade A)', '21 years of experience in electrical design, MEP control, scheme preparation as per Inspectorate rules, estimation and liaison for KSEB power allocation and energisation.'],
   ['Velayudhan K', 'Senior Electrical Consultant', 'B.Sc Electrical Engineering · A Grade Supervisor Licence', '30 years in Kerala State Electricity Board, retired as Chief Engineer (Transmission). Engineering, erection and commissioning of transformers, switchyards 11–220 kV, generators up to 2.5 MW and VFDs.'],
-  ['Jayakumar V', 'Technical Manager', 'B.Tech EEE · A Class Supervisory Licence (Grade A)', 'Over 16 years in electrical design, MEP control, scheme preparation as per Inspectorate rules, estimation and liaison for KSEB power allocation and energisation.'],
-  ['Devadas C', 'Project Engineer – EHV', 'Electrical Diploma · Supervisor Competency Certificate', '17+ years in EHV substations, GIS, transmission lines, oil and gas and cement projects across Kuwait, Qatar and Oman, plus 400/220 kV work with ABB India.'],
+  ['Salmanul Medar C U', 'Senior Electrical Consultant', 'B.E. Electrical and Electronics Engineering', '10 years of experience as a senior electrical consultant.'],
+  ['Devadas C', 'Project Engineer – EHV', 'Electrical Diploma · Supervisor Competency Certificate', '21 years of experience in EHV substations, GIS, transmission lines, oil and gas and cement projects across Kuwait, Qatar and Oman, plus 400/220 kV work with ABB India.'],
+  ['Rajani O R', 'Supervisor', 'A Grade Electrical Supervisor', 'Licence SA 887 · Valid up to 24.04.2031.'],
 ];
+export const owner = {
+  name: 'Krishnakumar V',
+  firm: 'Powerline Engineers',
+  role: 'A Grade Electrical Contractor',
+  licence: 'CA 485 · Valid up to 24/10/2028',
+  place: 'Pudussery, Palakkad',
+};
 export const vision = [
   ['Award', 'Our Vision', 'To be the most trusted electrical contractor and consultant in Kerala, known for safe, high quality power systems delivered within the stipulated time.'],
   ['Shield', 'Our Mission', 'To deliver HV and LV electrification of any magnitude with an experienced technical team, reputed approved products, quality workmanship and genuine customer care.'],
