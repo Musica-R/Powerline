@@ -27,7 +27,7 @@ export const quick = [
   ['Factory', 'Own Fabrication Shop', 'Control, motor control and relay panels built in-house'],
   ['Users', '33 Member Team', 'Supervisors, electricians, cable jointer and draftsman'],
 ];
-export const stats = [[20, '+', 'Years of Experience'], [27, '+', 'Major Clients'], [33, '', 'Team Members'], [33, ' kV', 'Switchyard Capability']];
+export const stats = [[30, '+', 'Years of Experience'], [27, '+', 'Major Clients'], [33, '', 'Team Members'], [33, ' kV', 'Switchyard Capability']];
 export const services = [
   ['Bolt', 'HV & LV Electrification', 'Complete industrial and commercial electrification from concept to commissioning, including 11 kV / 22 kV pole structures and switchyards.', "/assets/hv.jpg"],
   ['Gear', 'Transformers & DG Sets', 'Erection and commissioning of power transformers from 100 KVA to 10 MVA and generators from 20 KVA to 2.5 MW.', "/assets/form1.jpg"],

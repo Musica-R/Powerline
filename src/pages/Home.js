@@ -85,7 +85,7 @@ export default function Home() {
       </section>
 
       <section id="about" className="section container split">
-        <Reveal variant="left" className="split-img"><Img src="/assets/eng.jpg" alt="Engineers at work" /><div className="badge"><b>20+</b><span>Years of Experience</span></div></Reveal>
+        <Reveal variant="left" className="split-img"><Img src="/assets/eng.jpg" alt="Engineers at work" /><div className="badge"><b>30+</b><span>Years of Experience</span></div></Reveal>
         <div>
           <SectionTitle kicker="Who We Are" title="A Leading Consortium of Electrical Engineers" />
           <Reveal as="p" delay={150}>Powerline Engineers is a leading electrical contractor, engineers and consultant with experience in industrial and commercial electrification, both High Voltage and Low Voltage.</Reveal>
