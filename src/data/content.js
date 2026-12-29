@@ -72,7 +72,7 @@ export const clients = [
 
 export const team = [
   ['Jayakumar V', 'Technical Manager', 'B.Tech EEE · A Class Supervisory Licence (Grade A)', '21 years of experience in electrical design, MEP control, scheme preparation as per Inspectorate rules, estimation and liaison for KSEB power allocation and energisation.'],
-  ['Velayudhan K', 'Senior Electrical Consultant', 'B.Sc Electrical Engineering · A Grade Supervisor Licence', '30 years in Kerala State Electricity Board, retired as Chief Engineer (Transmission). Engineering, erection and commissioning of transformers, switchyards 11–220 kV, generators up to 2.5 MW and VFDs.'],
+  // ['Velayudhan K', 'Senior Electrical Consultant', 'B.Sc Electrical Engineering · A Grade Supervisor Licence', '30 years in Kerala State Electricity Board, retired as Chief Engineer (Transmission). Engineering, erection and commissioning of transformers, switchyards 11–220 kV, generators up to 2.5 MW and VFDs.'],
   ['Salmanul Medar C U', 'Senior Electrical Consultant', 'B.E. Electrical and Electronics Engineering', '10 years of experience as a senior electrical consultant.'],
   ['Devadas C', 'Project Engineer – EHV', 'Electrical Diploma · Supervisor Competency Certificate', '21 years of experience in EHV substations, GIS, transmission lines, oil and gas and cement projects across Kuwait, Qatar and Oman, plus 400/220 kV work with ABB India.'],
   ['Rajani O R', 'Supervisor', 'A Grade Electrical Supervisor', 'Licence SA 887 · Valid up to 24.04.2031.'],
